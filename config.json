@@ -5,8 +5,8 @@
   "action_type": "composite",
   "upstream": {
     "repository": "reviewdog/action-staticcheck",
-    "synced_tag": "v1.33.0",
-    "synced_commit": "c89a7974f4e093793ddc32bba79de7ac9345060f",
+    "synced_tag": "v1.34.1",
+    "synced_commit": "a9d23e16f283f2cbe6affeae97d9cb3e0d037c3b",
     "archived": false
   }
 }
